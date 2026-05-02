@@ -1,0 +1,27 @@
+/* Glow azul */
+.glow-hover:hover {
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.6);
+}
+
+/* Cards premium */
+.card-pro {
+  background: linear-gradient(145deg, #0b0f14, #070a0d);
+  border: 1px solid #1a222c;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Botón pro */
+.btn-primary {
+  background: linear-gradient(135deg, #00bfff, #0099cc);
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 12px rgba(0, 191, 255, 0.7);
+}
+
+/* Fondo más profundo */
+body {
+  background: radial-gradient(circle at top, #0b0f14, #05070a);
+}
