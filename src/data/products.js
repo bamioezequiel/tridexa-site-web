@@ -10,10 +10,10 @@ import img28 from "./imageTridexa/28.jpg"
 import img29 from "./imageTridexa/29.png"
 import img30 from "./imageTridexa/30.png"
 import img38 from "./imageTridexa/38.png"
-import img37 from "./imageTridexa/37.png"
+import img37 from "./imageTridexa/37.jpeg"
 import img2 from "./imageTridexa/2.jpeg"
 import img33 from "./imageTridexa/33.png"
-import img57 from "./imageTridexa/57.png"
+import img57 from "./imageTridexa/57.jpeg"
 
 import chopUnPocoDeChisme from "./imageTridexa/chopUnPocoDeChisme.webp"
 import llaveroMate from "./imageTridexa/llaveroMate.jpeg"
@@ -24,7 +24,7 @@ import llaveroConCopa from "./imageTridexa/llaveroConCopa.jpeg"
 import llaveroTipoStanley from "./imageTridexa/47.webp"
 import llaveroApoyaCelular from "./imageTridexa/llaveroApoyaCelular.webp"
 import llaveroIniciales from "./imageTridexa/llaveroIniciales.webp"
-import llaveroSkeleton from "./imageTridexa/llaveroSkeleton.webp"
+import llaveroSkeleton from "./imageTridexa/llaveroSkeleton.jpeg"
 
 export const products = [
   //-------------------- PASCUA --------------------
@@ -81,7 +81,7 @@ export const products = [
     name: "Mini Conejito con Canasta",
     description: "Figura pequeña ideal para souvenir.",
     price: 3000,
-    discount: 0,
+    discount: 20,
     discountTime: "0hs",
     categories: ["Pascua"],
     trend: false,
@@ -146,9 +146,9 @@ export const products = [
     id: 8,
     name: "Llavero de Mate",
     description: "Llavero con diseño de mate, simple y elegante.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros"],
     trend: false,
     stock: 20,
@@ -164,9 +164,9 @@ export const products = [
     id: 9,
     name: "Llavero Perro Globo",
     description: "Llavero con diseño de perro globo, divertido y moderno.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros"],
     trend: false,
     stock: 20,
@@ -186,9 +186,9 @@ export const products = [
     id: 10,
     name: "Llavero Esqueleto",
     description: "Diseño minimalista en blanco y negro.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros"],
     trend: false,
     stock: 20,
@@ -204,9 +204,9 @@ export const products = [
     id: 11,
     name: "Llavero Copa del Mundo",
     description: "Llavero inspirado en la Copa del Mundo.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
     trend: true,
     stock: 20,
@@ -222,9 +222,9 @@ export const products = [
     id: 12,
     name: "Llavero Pulpo Articulado",
     description: "Llavero articulado, divertido y flexible.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros"],
     trend: false,
     stock: 20,
@@ -241,9 +241,9 @@ export const products = [
     id: 13,
     name: "Llavero Camiseta Argentina Messi",
     description: "Llavero inspirado en la camiseta de Argentina.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
     trend: true,
     stock: 20,
@@ -260,9 +260,9 @@ export const products = [
     id: 14,
     name: "Llaveros Argentina Variados",
     description: "Colección de llaveros con temática Argentina.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
     trend: false,
     stock: 20,
@@ -279,9 +279,9 @@ export const products = [
     id: 15,
     name: "Llavero Argentina con Copa",
     description: "Diseño de Argentina con la Copa del Mundo.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
     trend: true,
     stock: 20,
@@ -315,9 +315,9 @@ export const products = [
     id: 17,
     name: "Llavero Apoya Celular AFA",
     description: "Soporte funcional para celular.",
-    price: 4000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 3600,
+    discount: 10,
+    discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
     trend: true,
     stock: 20,
@@ -351,9 +351,9 @@ export const products = [
     id: 19,
     name: "Llavero con Inicial",
     description: "Llavero personalizado con letra.",
-    price: 3000,
-    discount: 0,
-    discountTime: "0hs",
+    price: 2400,
+    discount: 20,
+    discountTime: "10 dias",
     categories: ["Llaveros"],
     trend: false,
     stock: 20,
