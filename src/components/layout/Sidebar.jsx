@@ -241,7 +241,7 @@ const Sidebar = ({
 
   {/* BAMIO (firma pro) */}
   <a
-                href="https://bamio.dev"
+                href="https://bamio.vercel.app"
                 target="_blank"
                 rel="noreferrer"
                 className="group relative px-4 py-2 rounded-full border border-white/5 hover:border-[#00A3FF]/30 transition-all duration-500"

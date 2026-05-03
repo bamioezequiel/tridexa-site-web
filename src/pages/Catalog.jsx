@@ -14,7 +14,8 @@ import {
 } from "lucide-react";
 
 const Catalog = ({ search = "" }) => {
-  const [sort, setSort] = useState("az");
+  // Cambiamos el estado inicial a "default" para controlar el orden por ID
+  const [sort, setSort] = useState("default");
   const ITEMS_PER_PAGE = 12;
   const [visibleCount, setVisibleCount] = useState(ITEMS_PER_PAGE);
 
@@ -32,10 +33,13 @@ const Catalog = ({ search = "" }) => {
     return products
       .filter((p) => {
         const matchesSearch = p.name.toLowerCase().includes(search.toLowerCase());
-        const matchesCategory = isAll || p.category === category;
-        return matchesSearch && matchesCategory;
+        const matchesCategory =
+          isAll || (p.categories && p.categories.includes(category));
+          return matchesSearch && matchesCategory;
       })
       .sort((a, b) => {
+        // Orden por ID Descendente: Los IDs más altos (Chops) primero, IDs bajos (Pascua) al final
+        if (sort === "default") return b.id - a.id; 
         if (sort === "az") return a.name.localeCompare(b.name);
         if (sort === "za") return b.name.localeCompare(a.name);
         if (sort === "price-low") return a.price - b.price;
@@ -50,7 +54,7 @@ const Catalog = ({ search = "" }) => {
   return (
     <div className="flex-1 min-h-screen bg-[#0D0D0E] text-white selection:bg-[#00A3FF]/30 overflow-x-hidden">
       
-      {/* 🌌 BACKGROUND AMBIENT (Mejorado) */}
+      {/* 🌌 BACKGROUND AMBIENT */}
       <div className="fixed inset-0 pointer-events-none">
         <div className="absolute top-[-10%] right-[-5%] w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-[#00A3FF]/10 blur-[120px] md:blur-[180px] rounded-full animate-pulse" />
         <div className="absolute bottom-[10%] left-[-10%] w-[250px] md:w-[450px] h-[250px] md:h-[450px] bg-blue-600/5 blur-[100px] md:blur-[150px] rounded-full" />
@@ -59,7 +63,7 @@ const Catalog = ({ search = "" }) => {
 
       <div className="relative z-10 max-w-[1600px] mx-auto px-4 md:px-8 lg:px-12 py-10 md:py-16">
         
-        {/* 🚀 HERO SECTION (Tu contenido original + Motion UI) */}
+        {/* 🚀 HERO SECTION */}
         <header className="mb-12 md:mb-20">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             
@@ -97,7 +101,7 @@ const Catalog = ({ search = "" }) => {
               </motion.p>
             </div>
 
-            {/* INDICADOR DE DISEÑOS (Stats) */}
+            {/* INDICADOR DE DISEÑOS */}
             <motion.div 
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -119,7 +123,7 @@ const Catalog = ({ search = "" }) => {
           </div>
         </header>
 
-        {/* 🎛️ TOOLBAR (Filtros Activos + Sort) */}
+        {/* 🎛️ TOOLBAR */}
         <div className="sticky top-6 z-30 mb-12">
           <div className="bg-[#111113]/70 backdrop-blur-3xl border border-white/10 rounded-2xl md:rounded-full p-2.5 shadow-[0_20px_50px_rgba(0,0,0,0.5)] flex flex-col md:flex-row items-center justify-between gap-4">
             
@@ -158,6 +162,8 @@ const Catalog = ({ search = "" }) => {
                 onChange={(e) => setSort(e.target.value)}
                 className="bg-transparent text-xs font-bold px-3 py-3 focus:outline-none cursor-pointer w-full md:w-44 uppercase tracking-widest"
               >
+                {/* Agregamos la opción por defecto que usa el orden de IDs */}
+                <option value="default">Sugeridos</option>
                 <option value="az">A → Z</option>
                 <option value="za">Z → A</option>
                 <option value="price-low">Menor Precio</option>
@@ -178,6 +184,7 @@ const Catalog = ({ search = "" }) => {
               {visibleProducts.map((product, i) => (
                 <motion.div
                   key={product.id}
+                  layout
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-50px" }}

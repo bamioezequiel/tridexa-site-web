@@ -84,7 +84,7 @@ const ProductDetail = () => {
           <span className="text-xs font-black uppercase tracking-widest">Volver</span>
         </button>
         <div className="hidden md:flex text-[10px] text-gray-600 font-bold uppercase tracking-widest bg-[#1A1A1D] px-4 py-2 rounded-full border border-white/5">
-          Catálogo <span className="mx-2">/</span> {product.category} <span className="mx-2">/</span> <span className="text-[#00A3FF]">{product.name}</span>
+          Catálogo <span className="mx-2">/</span> {product.categories?.join(" / ")} <span className="mx-2">/</span> <span className="text-[#00A3FF]">{product.name}</span>
         </div>
       </div>
 
@@ -140,7 +140,7 @@ const ProductDetail = () => {
           
           <div className="flex items-center gap-2 mb-4 flex-wrap">
             <span className="px-3 py-1 bg-[#00A3FF]/10 border border-[#00A3FF]/20 text-[#00A3FF] text-[9px] font-black uppercase tracking-widest rounded-full">
-              {product.category}
+              {product.categories?.join(" / ")}
             </span>
             {product.trend && (
               <span className="inline-flex items-center gap-1 px-3 py-1 bg-white/5 border border-white/10 text-white text-[9px] font-black uppercase tracking-widest rounded-full font-bold">

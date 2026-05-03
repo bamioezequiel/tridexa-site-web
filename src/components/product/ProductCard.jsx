@@ -88,7 +88,7 @@ const ProductCard = ({ product }) => {
         {/* Título y Categoría */}
         <div className="min-h-[50px] md:min-h-[60px]">
           <p className="text-[8px] text-[#00A3FF] uppercase font-bold tracking-[0.2em] mb-1">
-            {product.category}
+            {product.categories?.[0]}
           </p>
           <h3 className="text-white text-sm md:text-base font-bold leading-tight line-clamp-2">
             {product.name}
