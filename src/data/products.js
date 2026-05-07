@@ -21,10 +21,21 @@ import llaveroGlobo from "./imageTridexa/llaveroGlobo.jpeg"
 import llaveroPulpo from "./imageTridexa/llaveroPulpo.jpeg"
 import llaverosVariosArgentina from "./imageTridexa/llaverosVariosArgentina.jpeg"
 import llaveroConCopa from "./imageTridexa/llaveroConCopa.jpeg"
-import llaveroTipoStanley from "./imageTridexa/47.webp"
+import llaveroTipoStanley from "./imageTridexa/47.jpg"
 import llaveroApoyaCelular from "./imageTridexa/llaveroApoyaCelular.webp"
 import llaveroIniciales from "./imageTridexa/llaveroIniciales.webp"
 import llaveroSkeleton from "./imageTridexa/llaveroSkeleton.jpeg"
+import llaveroLumilagro from "./imageTridexa/llaveroLumilagro.jpg"
+import llaveroMonio from "./imageTridexa/llaveroMonio.jpg"
+import llaveroCangrejo from "./imageTridexa/LlaveroCangrejo.jpg"
+import llaveroBloqueMario from "./imageTridexa/llaveroBloqueMario.jpg"
+import cajaFiguritasMundialPremium from "./imageTridexa/cajaFiguritasMundialPremium.jpg"
+import cajaFiguritasMundialPremium2 from "./imageTridexa/cajaFiguritasMundialPremium2.jpg"
+import cajaFiguritasMundialEstandar from "./imageTridexa/cajaFiguritasMundialEstandar.jpg"
+import cajaFiguritasMundialEstandar2 from "./imageTridexa/cajaFiguritasMundialEstandar2.jpg"
+import cajaCompactaDorada from "./imageTridexa/cajaCompactaDorada.jpg"
+import cajaDeslizanteMundial from "./imageTridexa/cajaDeslizanteMundial.jpg"
+import cajaPokemon from "./imageTridexa/cajaPokemon.jpg"
 
 export const products = [
   //-------------------- PASCUA --------------------
@@ -146,7 +157,7 @@ export const products = [
     id: 8,
     name: "Llavero de Mate",
     description: "Llavero con diseño de mate, simple y elegante.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros"],
@@ -164,7 +175,7 @@ export const products = [
     id: 9,
     name: "Llavero Perro Globo",
     description: "Llavero con diseño de perro globo, divertido y moderno.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros"],
@@ -186,7 +197,7 @@ export const products = [
     id: 10,
     name: "Llavero Esqueleto",
     description: "Diseño minimalista en blanco y negro.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros"],
@@ -204,7 +215,7 @@ export const products = [
     id: 11,
     name: "Llavero Copa del Mundo",
     description: "Llavero inspirado en la Copa del Mundo.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
@@ -222,7 +233,7 @@ export const products = [
     id: 12,
     name: "Llavero Pulpo Articulado",
     description: "Llavero articulado, divertido y flexible.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros"],
@@ -241,7 +252,7 @@ export const products = [
     id: 13,
     name: "Llavero Camiseta Argentina Messi",
     description: "Llavero inspirado en la camiseta de Argentina.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
@@ -260,7 +271,7 @@ export const products = [
     id: 14,
     name: "Llaveros Argentina Variados",
     description: "Colección de llaveros con temática Argentina.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
@@ -279,7 +290,7 @@ export const products = [
     id: 15,
     name: "Llavero Argentina con Copa",
     description: "Diseño de Argentina con la Copa del Mundo.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros", "Mundial"],
@@ -351,7 +362,7 @@ export const products = [
     id: 19,
     name: "Llavero con Inicial",
     description: "Llavero personalizado con letra.",
-    price: 2400,
+    price: 2500,
     discount: 20,
     discountTime: "10 dias",
     categories: ["Llaveros"],
@@ -456,5 +467,164 @@ export const products = [
     image: chopUnPocoDeChisme,
     images: [chopUnPocoDeChisme],
     colors: [{ name: "Rosa", hex: "#FFC0CB", image: chopUnPocoDeChisme }]
-  }
+  },
+    {
+    id: 26,
+    name: "Llavero Termo Lumilagro",
+    description: "Llavero inspirado en el clásico termo Lumilagro, práctico y con excelente nivel de detalle.",
+    price: 2500,
+    discount: 20,
+    discountTime: "10 dias",
+    categories: ["Llaveros"],
+    trend: false,
+    stock: 20,
+    dimensions: "Estandar",
+    image: llaveroLumilagro,
+    images: [llaveroLumilagro],
+    colors: [
+      { name: "Azul", hex: "#0000FF", image: llaveroLumilagro }
+    ]
+  },
+  {
+    id: 27,
+    name: "Llavero Moño",
+    description: "Llavero con diseño de moño, delicado y adorable para decorar llaves o mochilas.",
+    price: 2500,
+    discount: 20,
+    discountTime: "10 dias",
+    categories: ["Llaveros"],
+    trend: false,
+    stock: 20,
+    dimensions: "Estandar",
+    image: llaveroMonio,
+    images: [llaveroMonio],
+    colors: [
+      { name: "Rosa", hex: "#FFC0CB", image: llaveroMonio }
+    ]
+  },
+  {
+    id: 28,
+    name: "Llavero Articulado Cangrejo",
+    description: "Llavero articulado con forma de cangrejo, flexible y divertido para todas las edades.",
+    price: 2500,
+    discount: 20,
+    discountTime: "10 dias",
+    categories: ["Llaveros"],
+    trend: false,
+    stock: 20,
+    dimensions: "Estandar",
+    image: llaveroCangrejo,
+    images: [llaveroCangrejo],
+    colors: [
+      { name: "Rojo", hex: "#FF0000", image: llaveroCangrejo }
+    ]
+  },
+    {
+    id: 29,
+    name: "Llavero Bloque Interrogación Super Mario",
+    description: "Llavero inspirado en el icónico bloque de interrogación de Super Mario, ideal para fanáticos gamer.",
+    price: 2500,
+    discount: 20,
+    discountTime: "10 dias",
+    categories: ["Llaveros", "Gaming"],
+    trend: true,
+    stock: 20,
+    dimensions: "Estandar",
+    image: llaveroBloqueMario,
+    images: [llaveroBloqueMario],
+    colors: [
+      { name: "Amarillo", hex: "#FFD700", image: llaveroBloqueMario }
+    ]
+  },
+    {
+    id: 30,
+    name: "Porta Figuritas Mundial 2026 Premium",
+    description: "Porta figuritas edición Mundial 2026 con diseño premium y relieve detallado de la Copa del Mundo. Ideal para proteger, organizar y transportar tu colección con un acabado moderno y resistente.",
+    price: 12000,
+    discount: 0,
+    discountTime: "0hs",
+    categories: ["Caja de Figuritas", "Mundial"],
+    trend: true,
+    stock: 5,
+    dimensions: "Edición Premium",
+    image: cajaFiguritasMundialPremium,
+    images: [
+      cajaFiguritasMundialPremium,
+      cajaFiguritasMundialPremium2
+    ],
+    colors: [
+      { name: "Dorado", hex: "#D4AF37", image: cajaFiguritasMundialPremium }
+    ]
+  },
+  {
+    id: 31,
+    name: "Caja Organizadora Oficial Figuritas Mundial 2026",
+    description: "Caja organizadora para figuritas del Mundial 2026 con separadores internos para una mejor clasificación y acceso rápido a tu colección. Diseño práctico, resistente y pensado para almacenar hasta 200 figuritas.",
+    price: 9000,
+    discount: 0,
+    discountTime: "0hs",
+    categories: ["Caja de Figuritas", "Mundial"],
+    trend: true,
+    stock: 5,
+    dimensions: "Capacidad para 200 figuritas",
+    image: cajaFiguritasMundialEstandar,
+    images: [
+      cajaFiguritasMundialEstandar,
+      cajaFiguritasMundialEstandar2
+    ],
+    colors: [
+      { name: "Negro", hex: "#000000", image: cajaFiguritasMundialEstandar }
+    ]
+  },
+    {
+    id: 32,
+    name: "Caja Compacta Dorada Mundial 2026",
+    description: "Caja compacta edición Mundial 2026 con terminación dorada y sistema de cierre a presión. Ideal para guardar figuritas, cartas o pequeños accesorios de forma segura y organizada.",
+    price: 6000,
+    discount: 0,
+    discountTime: "0hs",
+    categories: ["Caja de Figuritas", "Mundial"],
+    trend: true,
+    stock: 5,
+    dimensions: "Compacta",
+    image: cajaCompactaDorada,
+    images: [cajaCompactaDorada],
+    colors: [
+      { name: "Dorado", hex: "#D4AF37", image: cajaCompactaDorada }
+    ]
+  },
+  {
+    id: 33,
+    name: "Caja Deslizante Mundial 2026",
+    description: "Caja deslizante temática Mundial 2026 con diseño moderno y apertura suave. Perfecta para organizar figuritas y mantener tu colección protegida en todo momento.",
+    price: 5000,
+    discount: 0,
+    discountTime: "0hs",
+    categories: ["Caja de Figuritas", "Mundial"],
+    trend: true,
+    stock: 5,
+    dimensions: "Standard",
+    image: cajaDeslizanteMundial,
+    images: [cajaDeslizanteMundial],
+    colors: [
+      { name: "Negro", hex: "#000000", image: cajaDeslizanteMundial }
+    ]
+  },
+    {
+    id: 34,
+    name: "Caja Pokémon",
+    description: "Caja temática Pokémon ideal para guardar cartas, accesorios o pequeños coleccionables. Diseño resistente con excelente terminación y estilo inspirado en el universo Pokémon.",
+    price: 5500,
+    discount: 0,
+    discountTime: "0hs",
+    categories: ["Caja de Figuritas", "Gaming"],
+    trend: false,
+    stock: 5,
+    dimensions: "Standard",
+    image: cajaPokemon,
+    images: [cajaPokemon],
+    colors: [
+      { name: "Roja", hex: "#FF0000", image: cajaPokemon }
+    ]
+  },
 ];

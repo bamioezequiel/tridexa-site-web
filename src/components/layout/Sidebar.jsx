@@ -46,9 +46,10 @@ const Sidebar = ({
 
   const categories = [
     { name: "Mundial", icon: Globe },
-    { name: "Mates", icon: Coffee },
     { name: "Llaveros", icon: Key },
+    { name: "Caja de Figuritas", icon: Gift },
     { name: "Chop", icon: Beer },
+    { name: "Mates", icon: Coffee },
     { name: "Pascua", icon: Rabbit },
   ];
 
