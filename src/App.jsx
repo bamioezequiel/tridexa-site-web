@@ -10,7 +10,6 @@ import ProductDetail from "./pages/ProductDetail";
 import WhatsAppButton from "./components/ui/WhatsAppButton";
 import Trends from "./pages/Trends";
 import OrderNotification from "./components/ui/OrderNotification";
-import AdminPanel from "./components/AdminPanel/AdminPanel";
 
 function App() {
   const [search, setSearch] = useState("");
@@ -37,7 +36,6 @@ function App() {
             <Route path="/" element={<Catalog search={search} />} />
             <Route path="/tendencias" element={<Trends search={search} />} />
             <Route path="/product/:id" element={<ProductDetail />} />
-            <Route path="/admin" element={<AdminPanel />} />
 
           </Routes>
 
